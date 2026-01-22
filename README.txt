@@ -10,4 +10,4 @@ Umjetna inteligencija korištena je također za debugiranje i objašnjavanje poj
 
 
 
-POVEZNICA NA OVERLEAF PROJEKT: https://www.overleaf.com/project/6971e88c5423886e1074b64a
+POVEZNICA NA OVERLEAF PROJEKT: https://www.overleaf.com/read/jbmmrwrdhgnp#ba9c0a
