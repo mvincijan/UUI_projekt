@@ -1,13 +1,10 @@
-Za projekt su implementirane tri različite CNN arhitekture, svaka u zasebnoj datoteci kako bih omogućila neovisno treniranje pojedinih modela i smanjila moguće greške. 
+This project focuses on the implementation and comparison of different CNN architectures for image classification.
 
-1) Jednostavna CNN
+Models used: 
+1) Simple CNN
 2) MobileNetV2
 3) EfficientNetB0 
 
-Kod za 1) napisan je po uzoru na laboratorijske vježbe, kod za 2) i 3) je također po uzoru na lab. vježbe, ali je prilagođen uz pomoć internetskih izvora i umjetne inteligencije (ChatGPT). Detaljniji opis korištenih izvora nalazi se u projektnoj dokumentaciji.
+Technologies: Python, TensorFlow/Keras, NumPy, Matplotlib
 
-Umjetna inteligencija korištena je također za debugiranje i objašnjavanje pojedinih dijelova arhitektura. 
-
-
-
-POVEZNICA NA OVERLEAF PROJEKT: https://www.overleaf.com/read/jbmmrwrdhgnp#ba9c0a
+Model performance was evaluated based on accuracy and execution time. Final results are summarized in a comparative PDF report.
